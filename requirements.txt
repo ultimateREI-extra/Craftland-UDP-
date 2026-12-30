@@ -1,0 +1,6 @@
+httpx
+aiohttp
+pycryptodome
+protobuf-decoder
+google-play-scraper
+protobuf
